@@ -38,7 +38,7 @@ Inicie o servidor de desenvolvimento, limpando o cache do Metro Bundler para gar
 npx expo start -c
 ```
 
-### 4. Abiri no celular
+### 4. Abrir no celular
 - Após executar o comando, um QR Code aparecerá no seu terminal (ou no navegador).
 
 - Use a câmera do seu celular para escanear o QR Code.
